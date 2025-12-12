@@ -1,0 +1,23 @@
+[2025-12-12T13:07:35.347154] [REGISTRATION] New user enrolled: admin
+[2025-12-12T13:07:35.347603] [INIT] Default admin created (admin/admin1234)
+[2025-12-12T13:08:27.988808] [MFA_FAIL] Bad 2FA for admin
+[2025-12-12T13:10:43.618310] [MFA_FAIL] Bad 2FA for admin
+[2025-12-12T13:11:00.972770] [MFA_FAIL] Bad 2FA for admin
+[2025-12-12T13:11:51.224674] [AUTH_FAIL] Bad password for admin
+[2025-12-12T13:12:38.922567] [LOGIN_SUCCESS] User admin logged in. Risk: LOW
+[2025-12-12T13:14:32.296717] [LOGIN_SUCCESS] User admin logged in. Risk: LOW
+[2025-12-12T13:14:56.144373] [ADMIN] Manual key rotation triggered
+[2025-12-12T13:15:03.023695] [ADMIN] Manual key rotation triggered
+[2025-12-12T13:22:44.139161] [REGISTRATION] New user enrolled: admin
+[2025-12-12T13:22:44.139464] [INIT] Default admin created (admin/admin1234)
+[2025-12-12T13:23:05.385639] [LOGIN_SUCCESS] User admin logged in. Risk: LOW
+[2025-12-12T13:24:31.320701] [CRITICAL_WARN] Buffer Overflow simulated! Return address overwritten.
+[2025-12-12T13:25:20.689933] [CRITICAL_WARN] Trapdoor/Backdoor used for login!
+[2025-12-12T13:26:59.935146] [CRITICAL_WARN] Trapdoor/Backdoor used for login!
+[2025-12-12T13:27:09.144240] [ADMIN] Manual key rotation triggered
+[2025-12-12T13:29:47.597394] [REGISTRATION] New user enrolled: admin
+[2025-12-12T13:29:47.597858] [INIT] Default admin created (admin/admin1234)
+[2025-12-12T13:31:05.965028] [CRITICAL_WARN] Trapdoor/Backdoor used for login!
+[2025-12-12T13:31:13.045996] [ADMIN] Manual key rotation triggered
+[2025-12-12T13:31:28.403807] [AUTH_FAIL] Bad password for admin
+[2025-12-12T13:31:44.622545] [LOGIN_SUCCESS] User admin logged in. Risk: LOW
